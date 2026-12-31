@@ -1,12 +1,10 @@
 #include <iostream>
+#include <vector>
 using namespace std;
 
 int main()
 {
-    char c;
-    while (true)
-    {
-        cin >> c;
-        cout << int(c - '0') << endl;
-    }
+    vector<int> test;
+    test.push_back(1);
+    cout << test.size() << endl;
 }
